@@ -6,6 +6,7 @@
 ![Database](https://img.shields.io/badge/Database-SQLite-blue)
 ![Project](https://img.shields.io/badge/Course-CSE495-orange)
 ![Status](https://img.shields.io/badge/Status-Prototype_Completed-success)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 **Smart Appointments. Organized Queues. Connected Clinic Services.**
 
@@ -239,7 +240,19 @@ We sincerely thank our respected course instructor, Dr. Shamim H Ripon, for his 
 This project has provided us with practical experience in software development, project planning, teamwork, financial analysis and entrepreneurship.
 
 ---
+## License
 
+The ClinicQ software source code is licensed under the MIT License.
+
+Copyright (c) 2026 ClinicQ Project Team.
+
+See the [LICENSE](./LICENSE) file for details.
+
+The academic report, presentation, calculation workbook
+and third-party materials are not covered by this
+software license.
+
+---
 ## Disclaimer
 
 ClinicQ is developed for academic and demonstration purposes. It is not currently certified for production clinical use. Further security assessment, customer validation and operational testing are required before real-world deployment.
